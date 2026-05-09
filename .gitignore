@@ -1,0 +1,14 @@
+# Local secrets and machine-specific files
+config.yaml
+litellm.log
+claude-workdir.txt
+
+# Local legacy launchers kept only on this machine
+claude-mimo.ps1
+start-litellm.bat
+
+# OS/editor noise
+Thumbs.db
+.DS_Store
+*.tmp
+*.bak
